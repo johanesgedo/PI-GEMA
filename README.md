@@ -19,11 +19,39 @@ The software is organized as a workflow-based scientific engine. Data are proces
 
 **DOI:** https://doi.org/10.5281/zenodo.20513088
 
-Collaborators:
+Collaborators and Copyright Holder:
 1. Irfan Said
 2. Amin Siddiq Summi
 3. Almutahir
 4. Ardiansyah
+5. Fifiyatma
+6. Andi Citra Junopia
+7. Rusdin
+8. Rundubeli Hasan
+9. Indra Rahayu Setiawati
+10. Adliyah Safrudin
+11. Nur Istiqamah
+12. Fauzan Muhammad
+13. Sumaya Yulia Putri
+14. Hedianto
+15. Marsuddin Musa
+16. Armadi Chairunnas
+17. Marliani
+18. Imelda Nurprikhantika
+19. Sahrun
+20. Muhammad Aswan
+21. Muhamad Wahyudin Fadila
+22. Muhammad Dafri
+23. Muhammad Nur Ahsan Zakir
+24. Dityaresmi Suripatty
+25. Waode Berlian Ruamiana
+26. Milda Mayanti
+27. Nisa Rahmawati
+28. Salman Indra Bayu
+29. Nurhikmatul Jannah
+30. Muhammad Riamizar Makkulau
+31. Rosniah
+32. Wa Ode Kinanti Ayunin Asadih
 
 ---
 
